@@ -1,3 +1,3 @@
-34
-https://raw.githubusercontent.com/ranashahza/hexon-tool/main/HEXON_Tool_v34.exe
-f4f2e0a327b692fd6ef7357101c25a81
+35
+https://raw.githubusercontent.com/ranashahza/hexon-tool/main/HEXON_Tool_v35.exe
+838e789b59f81ea4b923c177bf23dad8
