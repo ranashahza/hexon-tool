@@ -1,3 +1,8 @@
-39
-https://raw.githubusercontent.com/ranashahza/hexon-tool/main/HEXON_Tool_v39.exe
-9b04bf0a6b84f6fa692f43a6cfd43d2a
+40
+https://raw.githubusercontent.com/ranashahza/hexon-tool/main/HEXON_Tool_v40.exe
+17bb3906e8361b6d3ab57af7f12c04fb
+- HEXON v40
+- New hardware ID: same ID and same key after Windows reinstall
+- Key keeps working if one hardware part changes
+- Old key keeps working, no new key needed
+- Internet connection required
